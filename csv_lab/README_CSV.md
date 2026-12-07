@@ -32,7 +32,10 @@ Tasks:
 ## Tasks
 
 ### Task 1 — Kafka Setup
-- Start Kafka using Docker
+- Start Kafka using Docker 
+
+docker_compose.yml up -d
+
 - Verify the broker is running
 
 ---
@@ -40,8 +43,10 @@ Tasks:
 ### Task 2 — Topic Design
 - Design a topic for CSV streaming
 - Choose:
-  - Topic name
+  - Topic name 
+  partitions.csv.raw 
   - Number of partitions
+  3
 - Justify your choices
 
 ---

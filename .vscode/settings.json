@@ -1,0 +1,9 @@
+{
+  "terminal.integrated.profiles.windows": {
+    "PowerShell (monenv)": {
+      "source": "PowerShell",
+      "args": ["-NoExit", "-Command", "conda activate spark_graph"]
+    }
+  },
+  "terminal.integrated.defaultProfile.windows": "PowerShell (monenv)"
+}
